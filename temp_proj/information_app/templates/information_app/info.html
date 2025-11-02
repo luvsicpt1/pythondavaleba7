@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ჩემი ინფორმაცია</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+    <h1>ჩემი ინფორმაცია</h1>
+
+    <p><strong>სახელი:</strong> {{ first_name }}</p>
+    <p><strong>გვარი:</strong> {{ last_name }}</p>
+    <p><strong>ასაკი:</strong> {{ age }}</p>
+    <p><strong>სიმაღლე:</strong> {{ height }}</p>
+    <p><strong>ქალაქი:</strong> {{ city }}</p>
+
+    <a href="/hobbies/">ნახე ჩემი ჰობები</a>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ჩემი ჰობები</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+    <h1>ჩემი ჰობები</h1>
+
+    <ul>
+        {% for hobby in hobbies %}
+            <li>{{ hobby }}</li>
+        {% endfor %}
+    </ul>
+
+    {% if grade == 12 %}
+        <p>მე ვარ <strong>აბიტურიენტი</strong> 🎓</p>
+    {% else %}
+        <p>მე ვარ <strong>მომავალი აბიტურიენტი</strong> 📚</p>
+    {% endif %}
+
+    <a href="/info/">დაბრუნდი უკან</a>
+</body>
+</html>
